@@ -1,3 +1,3 @@
 well  
-wine . 
-essentially .  
+wine
+essentially  
